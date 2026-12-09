@@ -15,6 +15,6 @@ I spend my time tuning consumer hardware, troubleshooting Linux/GPU drivers, and
 ---
 
 ### 📂 What I Share Here & on Hugging Face
-* **[Local LLM VRAM & System RAM Offload Guide](./local-llm-vram-guide)** — Practical GGUF quantization and layer-offload chart for 4GB–32GB GPUs (8K context, Q8 KV cache, 4GB system RAM offload ceiling).
-* **[RX 9060 XT `llamacpp.ini` Presets](./rx9060xt-llamacpp-presets)** — Hardware-tuned `llamacpp.ini` configs featuring `n-cpu-moe` expert splits, core-matched thread allocation (`threads=6`, `threads-batch=10`), and `ngram-mod,draft-mtp` speculative decoding.
+* **[Local LLM VRAM & System RAM Offload Guide](https://github.com/HaraNyooo/local-llm-vram-guide)** — Practical GGUF quantization and layer-offload chart for 4GB–32GB GPUs (8K context, Q8 KV cache, 4GB system RAM offload ceiling).
+* **[RX 9060 XT `llamacpp.ini` Presets](https://huggingface.co/collections/HaraNyoo/rx-9060-xt-16gb-32gb-3200mhz-ryzen-5-5600-avx2)** — Hardware-tuned `llamacpp.ini` configs featuring `n-cpu-moe` expert splits, core-matched thread allocation (`threads=6`, `threads-batch=10`), and `ngram-mod,draft-mtp` speculative decoding.
 * **[Hugging Face (`HaraNyoo`)](https://huggingface.co/HaraNyoo)** — Long-context model evaluations (up to 75K context), finetune comparisons, and GGUF collections.
